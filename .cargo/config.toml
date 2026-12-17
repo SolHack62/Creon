@@ -1,0 +1,6 @@
+# Runtime C de Visual C++ lié dans le binaire : recon.exe tourne sur un Windows neuf, sans le redistribuable
+# Visual C++ (sans ce drapeau, il demande VCRUNTIME140.dll et les api-ms-win-crt-*.dll). Le drapeau vaut pour
+# toute compilation de la cible, tests compris : ce qui est essayé est lié comme ce qui est livré. Les
+# bibliothèques C compilées par les crates (SQLite de rusqlite) suivent le même choix, par le crate cc.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

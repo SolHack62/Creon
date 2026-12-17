@@ -1,0 +1,80 @@
+RECON : DÉMONSTRATION EN LIGNE DE COMMANDE
+==========================================
+
+Ce dossier contient le moteur de réconciliation recon.exe, un jeu d'essai fictif
+et un script qui enchaîne une réconciliation complète. Tout se passe sur cette
+machine : aucun réseau, aucun serveur, aucune installation.
+
+Prérequis
+---------
+Windows 10 ou 11, 64 bits (x64). Rien d'autre : recon.exe ne dépend que de
+bibliothèques livrées avec Windows (liste dans DEPENDANCES.txt).
+
+Contenu
+-------
+  recon.exe             le moteur, seul fichier exécutable
+  demo.cmd              le script de démonstration
+  donnees\              jeu d'essai fictif (aucune donnée réelle)
+    export_sygma.xlsx     export SYGMA
+    releve_beac.pdf       relevé BEAC à couche texte
+    referentiel_svt.csv   référentiel des SVT
+  DEPENDANCES.txt       bibliothèques dont recon.exe a besoin (dumpbin)
+  SHA256SUMS.txt        empreinte SHA-256 de chaque fichier du dossier
+
+1. Vérifier le dossier
+----------------------
+Dans une invite de commandes ouverte dans ce dossier :
+
+  certutil -hashfile recon.exe SHA256
+
+L'empreinte affichée doit être celle de recon.exe dans SHA256SUMS.txt. Faire de
+même pour les autres fichiers si besoin.
+
+2. Lancer la démonstration
+--------------------------
+  demo.cmd
+
+Le script écrit tout dans un dossier sortie\, créé à côté de lui :
+  01-lecture-export.json   lecture de l'export (lignes et anomalies)
+  02-lecture-releve.json   lecture du relevé (transactions)
+  03-referentiel.json      import du référentiel SVT
+  04-rapprochement.json    rapprochement au 20/03/2026
+  05-rapport.json          synthèse et empreinte du classeur
+  06-journal.json          vérification du journal d'audit
+  07-tete.json             tête du journal notée dans tetes_du_journal.txt
+  08-etat.json             nombres et tailles de la base
+  rapport.xlsx             classeur en cinq feuilles : Synthese, Rapprochements,
+                           Ecarts_Anomalies, Journal_Piste_Audit, Detail_Pieces
+  demo.sqlite              base : pièces, lectures, rapprochement, journal chaîné
+
+La base est déclarée en mode démonstration, et chaque acte est signé
+demo.operateur dans le journal. Pour rejouer la démonstration depuis zéro,
+déplacer ou retirer le dossier sortie\ : le script refuse de l'écraser.
+
+Le rapprochement du jeu d'essai sort avec le code 2 : il porte des anomalies,
+voulues, que le classeur montre dans la feuille Ecarts_Anomalies.
+
+3. Utiliser recon.exe directement
+---------------------------------
+  recon.exe
+
+sans argument affiche l'aide complète. Codes de sortie :
+  0  fait, sans anomalie
+  1  commande, fichier, pièce ou base invalide
+  2  pièce rejetée, rapprochement avec anomalies, ou base avec un défaut
+  3  écriture concurrente : rien n'est écrit, relancer la même commande
+  4  verrou refusé (mode de la base différent, --acteur absent en production)
+
+Limites
+-------
+- L'auteur donné par --acteur n'est pas authentifié : il dit qui a lancé la
+  commande, il ne le prouve pas.
+- Le journal n'a pas d'ancre extérieure : noter sa tête (journal tete) sur un
+  autre support, puis la comparer (journal comparer), montre un journal
+  tronqué ou réécrit depuis.
+- Les relevés PDF doivent avoir une couche texte : un relevé scanné (image) est
+  rejeté, jamais deviné.
+- Relevés en entrée : les relevés mensuels du Trésor tels que la BEAC les émet,
+  un par compte et par mois, jamais des relevés journaliers tirés de ceux-ci
+  (relevés « enfants », format CRCT). Un relevé du mois sert à chaque journée
+  rapprochée : seuls les jours que l'export vise sont examinés.

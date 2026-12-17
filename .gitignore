@@ -1,0 +1,19 @@
+# Compilation
+/target/
+**/target/
+
+# Bases, classeurs et pièces produits localement : jamais versionnés
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.partiel-*
+
+# Environnements et éditeurs
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini

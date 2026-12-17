@@ -1,0 +1,49 @@
+[workspace]
+resolver = "2"
+members = ["crates/rc-core", "crates/rc-rules", "crates/rc-ingest", "crates/rc-enclos", "crates/rc-store", "crates/rc-report", "crates/rc-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "LicenseRef-Proprietary"
+publish = false
+
+[workspace.dependencies]
+rust_decimal = { version = "1", default-features = false, features = ["std"] }
+toml = "1"
+sha2 = { version = "0.11", default-features = false }
+rc-core = { path = "crates/rc-core" }
+rc-rules = { path = "crates/rc-rules" }
+rc-ingest = { path = "crates/rc-ingest" }
+rc-enclos = { path = "crates/rc-enclos" }
+rc-store = { path = "crates/rc-store" }
+rc-report = { path = "crates/rc-report" }
+calamine = { version = "0.40", features = ["dates"] }
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+serde_json = { version = "1", features = ["raw_value"] }
+pdf-extract = "0.12"
+flate2 = "1"
+regex = "1"
+# Déjà présente dans le graphe (dépendance de chrono) : même version, aucun téléchargement
+windows-sys = "0.61"
+# SQLite compilée avec le binaire (`bundled`) : aucune bibliothèque système à installer sur le poste
+rusqlite = { version = "0.44", features = ["bundled"] }
+# Classeur xlsx de la restitution (rc-report) : sans fonctionnalité optionnelle, téléchargé une fois le 2026-12-13
+rust_xlsxwriter = { version = "=0.106.0", default-features = false }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+float_arithmetic = "deny"
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+# Pas de `panic = "abort"` : le lecteur PDF isole la bibliothèque d'extraction par `catch_unwind`, qui a besoin du
+# déroulement de pile pour transformer une panique sur un fichier invalide en rejet du fichier.
+[profile.release]
+lto = true
+codegen-units = 1

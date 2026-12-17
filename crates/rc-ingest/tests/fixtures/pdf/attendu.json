@@ -1,0 +1,505 @@
+{
+ "parent_beac": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472763/202",
+    "compte_contrepartie": "",
+    "bic_brut": "CORITDNDXXX",
+    "libelle": "BANQUE BETA",
+    "libelle_brut": "BANQUE BETA BANQUE BETA ref CORITDNDXXX",
+    "montant_debit": "0",
+    "montant_credit": "9200000000",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472764/103",
+    "compte_contrepartie": "008401",
+    "bic_brut": "",
+    "libelle": "BANQUE GAMMA AGENCE CENTRE",
+    "libelle_brut": "/008401 BANQUE GAMMA BANQUE GAMMA AGENCE CENTRE",
+    "montant_debit": "2667.56",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472765/103",
+    "compte_contrepartie": "8300",
+    "bic_brut": "",
+    "libelle": "BANQUE DELTA",
+    "libelle_brut": "/8300 BANQUE DELTA BANQUE DELTA montant illisible",
+    "montant_debit": "0",
+    "montant_credit": "0",
+    "montants_illisibles": [
+     "5OO"
+    ],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472766/103",
+    "compte_contrepartie": "8300",
+    "bic_brut": "",
+    "libelle": "BANQUE DELTA",
+    "libelle_brut": "/8300 BANQUE DELTA BANQUE DELTA hors plafond",
+    "montant_debit": "0",
+    "montant_credit": "2000000000000000000",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "13/03/2026",
+    "nrt": "R2472770/103",
+    "compte_contrepartie": "8112",
+    "bic_brut": "",
+    "libelle": "BANQUE EPSILON",
+    "libelle_brut": "/8112 BANQUE EPSILON BANQUE EPSILON",
+    "montant_debit": "1234567",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "13/03/2026",
+    "nrt": "R2472771/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA ambigu",
+    "montant_debit": "0",
+    "montant_credit": "0",
+    "montants_illisibles": [
+     "1.234"
+    ],
+    "code_type": "006"
+   }
+  ]
+ },
+ "parent_police_incorporee": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472763/202",
+    "compte_contrepartie": "",
+    "bic_brut": "CORITDNDXXX",
+    "libelle": "BANQUE BETA",
+    "libelle_brut": "BANQUE BETA BANQUE BETA ref CORITDNDXXX",
+    "montant_debit": "0",
+    "montant_credit": "9200000000",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472764/103",
+    "compte_contrepartie": "008401",
+    "bic_brut": "",
+    "libelle": "BANQUE GAMMA AGENCE CENTRE",
+    "libelle_brut": "/008401 BANQUE GAMMA BANQUE GAMMA AGENCE CENTRE",
+    "montant_debit": "2667.56",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472765/103",
+    "compte_contrepartie": "8300",
+    "bic_brut": "",
+    "libelle": "BANQUE DELTA",
+    "libelle_brut": "/8300 BANQUE DELTA BANQUE DELTA montant illisible",
+    "montant_debit": "0",
+    "montant_credit": "0",
+    "montants_illisibles": [
+     "5OO"
+    ],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472766/103",
+    "compte_contrepartie": "8300",
+    "bic_brut": "",
+    "libelle": "BANQUE DELTA",
+    "libelle_brut": "/8300 BANQUE DELTA BANQUE DELTA hors plafond",
+    "montant_debit": "0",
+    "montant_credit": "2000000000000000000",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "13/03/2026",
+    "nrt": "R2472770/103",
+    "compte_contrepartie": "8112",
+    "bic_brut": "",
+    "libelle": "BANQUE EPSILON",
+    "libelle_brut": "/8112 BANQUE EPSILON BANQUE EPSILON",
+    "montant_debit": "1234567",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "13/03/2026",
+    "nrt": "R2472771/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA ambigu",
+    "montant_debit": "0",
+    "montant_credit": "0",
+    "montants_illisibles": [
+     "1.234"
+    ],
+    "code_type": "006"
+   }
+  ]
+ },
+ "enfant_crct": {
+  "pays": null,
+  "periode": "",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "8208 BANQUE ALPHA SA",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006",
+    "source_pdf_format": "enfant_crct"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472763/202",
+    "compte_contrepartie": "",
+    "bic_brut": "",
+    "libelle": "BANQUE BETA",
+    "libelle_brut": "BANQUE BETA",
+    "montant_debit": "0",
+    "montant_credit": "9200000000",
+    "montants_illisibles": [],
+    "code_type": "006",
+    "source_pdf_format": "enfant_crct"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472764/103",
+    "compte_contrepartie": "8401",
+    "bic_brut": "",
+    "libelle": "BANQUE GAMMA AGENCE CENTRE",
+    "libelle_brut": "8401 BANQUE GAMMA AGENCE CENTRE",
+    "montant_debit": "2668",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006",
+    "source_pdf_format": "enfant_crct"
+   }
+  ]
+ },
+ "pages_vides": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "defaut_entete": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "montant_deborde": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472763/202",
+    "compte_contrepartie": "",
+    "bic_brut": "CORITDNDXXX",
+    "libelle": "BANQUE BETA",
+    "libelle_brut": "BANQUE BETA BANQUE BETA ref CORITDNDXXX",
+    "montant_debit": "92",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "nrt_deborde_du_tableau": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R247276",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "date_sous_un_tableau": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "13/03/2026",
+    "nrt": "R2472764/103",
+    "compte_contrepartie": "008401",
+    "bic_brut": "",
+    "libelle": "BANQUE GAMMA AGENCE CENTRE",
+    "libelle_brut": "/008401 BANQUE GAMMA BANQUE GAMMA AGENCE CENTRE",
+    "montant_debit": "2667.56",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "13/03/2026",
+    "nrt": "R2472770/103",
+    "compte_contrepartie": "8112",
+    "bic_brut": "",
+    "libelle": "BANQUE EPSILON",
+    "libelle_brut": "/8112 BANQUE EPSILON BANQUE EPSILON",
+    "montant_debit": "1234567",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "ligne_sous_le_tableau": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "deux_jours_sur_une_page": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472770/103",
+    "compte_contrepartie": "8112",
+    "bic_brut": "",
+    "libelle": "BANQUE EPSILON",
+    "libelle_brut": "/8112 BANQUE EPSILON BANQUE EPSILON",
+    "montant_debit": "1234567",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "date_impossible": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "31/02/2026",
+    "nrt": "R2472761/103",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "ligne_006_sans_date": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": []
+ },
+ "ligne_006_tronquee": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "ligne_006_sans_nrt": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": [
+   {
+    "date": "12/03/2026",
+    "nrt": "",
+    "compte_contrepartie": "8208",
+    "bic_brut": "",
+    "libelle": "BANQUE ALPHA SA",
+    "libelle_brut": "/8208 BANQUE ALPHA SA BANQUE ALPHA SA Cotisation mars",
+    "montant_debit": "975000",
+    "montant_credit": "0",
+    "montants_illisibles": [],
+    "code_type": "006"
+   },
+   {
+    "date": "12/03/2026",
+    "nrt": "R2472763/202",
+    "compte_contrepartie": "",
+    "bic_brut": "CORITDNDXXX",
+    "libelle": "BANQUE BETA",
+    "libelle_brut": "BANQUE BETA BANQUE BETA ref CORITDNDXXX",
+    "montant_debit": "0",
+    "montant_credit": "9200000000",
+    "montants_illisibles": [],
+    "code_type": "006"
+   }
+  ]
+ },
+ "image_seule": {
+  "pays": null,
+  "periode": "",
+  "transactions": []
+ },
+ "texte_invisible": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": []
+ },
+ "mixte": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": []
+ },
+ "chiffre": {
+  "erreur": "PDFPasswordIncorrect"
+ },
+ "protege_lecture_libre": {
+  "pays": "CG",
+  "periode": "Mars 2026",
+  "transactions": []
+ },
+ "contenu_invalide": {
+  "pays": null,
+  "periode": "",
+  "transactions": []
+ },
+ "tronque": {
+  "erreur": "PSEOF"
+ },
+ "non_pdf": {
+  "erreur": "PDFSyntaxError"
+ },
+ "zero_octet": {
+  "erreur": "PDFSyntaxError"
+ }
+}

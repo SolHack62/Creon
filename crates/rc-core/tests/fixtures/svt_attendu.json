@@ -1,0 +1,889 @@
+{
+ "unicode": "14.0.0",
+ "referentiel": [
+  {
+   "code_sygma": "8208",
+   "bic": "CORITDNDXXX",
+   "nom_complet": "Banque Alpha SA",
+   "nom_court": null,
+   "ville": "Brazzaville",
+   "pays": "CG",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8401",
+   "bic": null,
+   "nom_complet": "Banque Gamma",
+   "nom_court": null,
+   "ville": "Pointe-Noire",
+   "pays": "CG",
+   "statut": "a_completer"
+  },
+  {
+   "code_sygma": "8300",
+   "bic": "DELTACGXXXX",
+   "nom_complet": "Banque Delta",
+   "nom_court": null,
+   "ville": "Brazzaville",
+   "pays": "CG",
+   "statut": "inactif"
+  },
+  {
+   "code_sygma": "8112",
+   "bic": "EPSICMCX",
+   "nom_complet": "Banque Epsilon",
+   "nom_court": null,
+   "ville": "Douala",
+   "pays": "CM",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8105",
+   "bic": null,
+   "nom_complet": "Crédit Communautaire d'Afrique",
+   "nom_court": null,
+   "ville": "Yaoundé",
+   "pays": "CM",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8110",
+   "bic": "ECOCCMCX",
+   "nom_complet": "Ecobank Cameroun",
+   "nom_court": null,
+   "ville": "Douala",
+   "pays": "CM",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8210",
+   "bic": "ECOCCGCG",
+   "nom_complet": "Ecobank Congo",
+   "nom_court": null,
+   "ville": "Brazzaville",
+   "pays": "CG",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8120",
+   "bic": null,
+   "nom_complet": "Afriland First Bank",
+   "nom_court": "AFB",
+   "ville": "Yaoundé",
+   "pays": "CM",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8130",
+   "bic": null,
+   "nom_complet": "Société Générale Cameroun",
+   "nom_court": null,
+   "ville": "Douala",
+   "pays": "CM",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8140",
+   "bic": null,
+   "nom_complet": "Banque Internationale du Cameroun pour l'Épargne et le Crédit",
+   "nom_court": "BICEC",
+   "ville": "Douala",
+   "pays": "CM",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8150",
+   "bic": "INACTIFXXXX",
+   "nom_complet": "Banque Oméga Inactive",
+   "nom_court": "BOI",
+   "ville": "Libreville",
+   "pays": "GA",
+   "statut": "inactif"
+  },
+  {
+   "code_sygma": "8160",
+   "bic": null,
+   "nom_complet": "Union Sans Pays",
+   "nom_court": null,
+   "ville": "",
+   "pays": null,
+   "statut": "a_completer"
+  },
+  {
+   "code_sygma": "8510",
+   "bic": null,
+   "nom_complet": "Société Générale Tchad",
+   "nom_court": null,
+   "ville": "N'Djamena",
+   "pays": "TD",
+   "statut": "actif"
+  },
+  {
+   "code_sygma": "8610",
+   "bic": null,
+   "nom_complet": "Banco Nacional de Guinea Ecuatorial",
+   "nom_court": "BANGE",
+   "ville": "Malabo",
+   "pays": "GQ",
+   "statut": "actif"
+  }
+ ],
+ "normaliser": [
+  [
+   "",
+   ""
+  ],
+  [
+   "Crédit Communautaire d'Afrique",
+   "credit communautaire d'afrique"
+  ],
+  [
+   "YAOUNDÉ",
+   "yaounde"
+  ],
+  [
+   "N'Djaména",
+   "n'djamena"
+  ],
+  [
+   "Œuvre Straße Ærø",
+   "uvre strae r"
+  ],
+  [
+   "Ǆ ǅ ﬁ Å K",
+   "   a k"
+  ],
+  [
+   "ÀÉÎÕÜ çñ ÿ",
+   "aeiou cn y"
+  ],
+  [
+   "Société Générale — Cameroun",
+   "societe generale  cameroun"
+  ],
+  [
+   "ĲSSEL Ł ł Đ đ",
+   "ssel    "
+  ],
+  [
+   "１２３ ＡＢＣ",
+   " "
+  ],
+  [
+   "é́ é",
+   "e e"
+  ],
+  [
+   "TCHAD\tNDJAMENA",
+   "tchad\tndjamena"
+  ]
+ ],
+ "sigles": [
+  [
+   "Banque Alpha SA",
+   [
+    "ba"
+   ]
+  ],
+  [
+   "Banque Gamma",
+   [
+    "bg"
+   ]
+  ],
+  [
+   "Banque Delta",
+   [
+    "bd"
+   ]
+  ],
+  [
+   "Banque Epsilon",
+   [
+    "be"
+   ]
+  ],
+  [
+   "Crédit Communautaire d'Afrique",
+   [
+    "ca",
+    "cca"
+   ]
+  ],
+  [
+   "Ecobank Cameroun",
+   [
+    "ec"
+   ]
+  ],
+  [
+   "Ecobank Congo",
+   [
+    "ec"
+   ]
+  ],
+  [
+   "Afriland First Bank",
+   [
+    "af",
+    "afb"
+   ]
+  ],
+  [
+   "Société Générale Cameroun",
+   [
+    "gc",
+    "sgc"
+   ]
+  ],
+  [
+   "Banque Internationale du Cameroun pour l'Épargne et le Crédit",
+   [
+    "bicpec",
+    "cpe"
+   ]
+  ],
+  [
+   "Banque Oméga Inactive",
+   [
+    "boi",
+    "oi"
+   ]
+  ],
+  [
+   "Union Sans Pays",
+   [
+    "sp",
+    "usp"
+   ]
+  ],
+  [
+   "Société Générale Tchad",
+   [
+    "gt",
+    "sgt"
+   ]
+  ],
+  [
+   "Banco Nacional de Guinea Ecuatorial",
+   [
+    "bnge"
+   ]
+  ],
+  [
+   "",
+   []
+  ],
+  [
+   "Banque",
+   []
+  ],
+  [
+   "Banque de l'Union",
+   [
+    "bu"
+   ]
+  ],
+  [
+   "Standard Chartered Bank Cameroon",
+   [
+    "cc",
+    "scbc"
+   ]
+  ],
+  [
+   "Union Bank of Cameroon",
+   [
+    "ubc"
+   ]
+  ],
+  [
+   "Crédit du Sahel SA",
+   [
+    "cs"
+   ]
+  ],
+  [
+   "B.G.F.I. Bank",
+   [
+    "bgfi",
+    "bgfib"
+   ]
+  ],
+  [
+   "Commercial Bank - Cameroun",
+   [
+    "cbc"
+   ]
+  ],
+  [
+   "La Régionale d'Épargne et de Crédit",
+   [
+    "re",
+    "rec"
+   ]
+  ],
+  [
+   "United Bank for Africa",
+   [
+    "ua",
+    "uba"
+   ]
+  ],
+  [
+   "Société Commerciale de Banque",
+   [
+    "scb"
+   ]
+  ],
+  [
+   "BGFIBank Gabon",
+   [
+    "bg"
+   ]
+  ],
+  [
+   "Citi",
+   []
+  ],
+  [
+   "ÉÉ ÀÀ",
+   [
+    "ea"
+   ]
+  ]
+ ],
+ "libelles": [
+  [
+   "",
+   "",
+   null
+  ],
+  [
+   "BANQUE BETA BANQUE BETA ref CORITDNDXXX",
+   "CORITDNDXXX",
+   "8208"
+  ],
+  [
+   "virement",
+   " coritdndxxx ",
+   "8208"
+  ],
+  [
+   "virement",
+   "CORITDND",
+   null
+  ],
+  [
+   "virement",
+   "DELTACGXXXX",
+   null
+  ],
+  [
+   "virement",
+   "INACTIFXXXX",
+   null
+  ],
+  [
+   "virement",
+   "ABC",
+   null
+  ],
+  [
+   "Règlement cotisation 8112 mars",
+   "",
+   "8112"
+  ],
+  [
+   "cotisation 8150",
+   "",
+   null
+  ],
+  [
+   "cotisation 8300",
+   "",
+   null
+  ],
+  [
+   "cotisation 9112",
+   "",
+   null
+  ],
+  [
+   "cotisation 81120",
+   "",
+   null
+  ],
+  [
+   "cotisation x8112",
+   "",
+   null
+  ],
+  [
+   "cotisation 8112.",
+   "",
+   "8112"
+  ],
+  [
+   "cotisation 8999 puis 8401",
+   "",
+   "8401"
+  ],
+  [
+   "VIR CCA COTISATION",
+   "",
+   "8105"
+  ],
+  [
+   "vir cca",
+   "",
+   "8105"
+  ],
+  [
+   "VIREMENT AFB YAOUNDE",
+   "",
+   "8120"
+  ],
+  [
+   "ECOBANK",
+   "",
+   null
+  ],
+  [
+   "ECOBANK CAMEROUN",
+   "",
+   "8110"
+  ],
+  [
+   "ECOBANK CONGO BRAZZAVILLE",
+   "",
+   "8210"
+  ],
+  [
+   "ECOBANK DOUALA",
+   "",
+   "8110"
+  ],
+  [
+   "EC",
+   "",
+   null
+  ],
+  [
+   "SGC DOUALA",
+   "",
+   "8130"
+  ],
+  [
+   "SOCIETE GENERALE",
+   "",
+   null
+  ],
+  [
+   "SOCIETE GENERALE TCHAD",
+   "",
+   "8510"
+  ],
+  [
+   "SOCIETE GENERALE CAMEROUN",
+   "",
+   "8130"
+  ],
+  [
+   "SGT",
+   "",
+   "8510"
+  ],
+  [
+   "BICEC",
+   "",
+   "8140"
+  ],
+  [
+   "BANQUE INTERNATIONALE",
+   "",
+   null
+  ],
+  [
+   "BOI LIBREVILLE",
+   "",
+   null
+  ],
+  [
+   "OMEGA",
+   "",
+   null
+  ],
+  [
+   "BANGE MALABO",
+   "",
+   "8610"
+  ],
+  [
+   "GUINEA",
+   "",
+   null
+  ],
+  [
+   "BANQUE ALPHA SA",
+   "",
+   null
+  ],
+  [
+   "ALPHA",
+   "",
+   null
+  ],
+  [
+   "BANQUE",
+   "",
+   null
+  ],
+  [
+   "XY",
+   "",
+   null
+  ],
+  [
+   "UNION SANS PAYS",
+   "",
+   "8160"
+  ],
+  [
+   "USP",
+   "",
+   "8160"
+  ],
+  [
+   "EPSILON DOUALA",
+   "",
+   "8112"
+  ],
+  [
+   "DOUALA",
+   "",
+   "8112"
+  ],
+  [
+   "BRAZZAVILLE",
+   "",
+   "8208"
+  ],
+  [
+   "GAMMA POINTE NOIRE",
+   "",
+   "8401"
+  ],
+  [
+   "Crédit Communautaire",
+   "",
+   "8105"
+  ],
+  [
+   "afriland",
+   "",
+   null
+  ],
+  [
+   "FIRST",
+   "",
+   null
+  ],
+  [
+   "BAS",
+   "",
+   null
+  ],
+  [
+   "BG",
+   "",
+   "8401"
+  ],
+  [
+   "BE",
+   "",
+   "8112"
+  ],
+  [
+   "BD",
+   "",
+   null
+  ],
+  [
+   "ES",
+   "",
+   null
+  ],
+  [
+   "NACIONAL",
+   "",
+   null
+  ],
+  [
+   "tchad",
+   "",
+   "8510"
+  ],
+  [
+   "delta",
+   "",
+   null
+  ]
+ ],
+ "controles": [
+  {
+   "code": "8208",
+   "bic": "CORITDND",
+   "bloque": false,
+   "anomalie": null
+  },
+  {
+   "code": "8401",
+   "bic": "GAMMABIC",
+   "bloque": false,
+   "anomalie": {
+    "type_anomalie": "SVT_INCOMPLET",
+    "code_svt": "8401",
+    "bic_svt": null,
+    "detail": "SVT 8401 (Banque Gamma) est à compléter dans le Référentiel. Traitement continué avec les données disponibles."
+   }
+  },
+  {
+   "code": "8300",
+   "bic": "DELTABIC",
+   "bloque": true,
+   "anomalie": {
+    "type_anomalie": "SVT_INACTIF",
+    "code_svt": "8300",
+    "bic_svt": "DELTACGXXXX",
+    "detail": "SVT 8300 (Banque Delta) est inactif — feuille bloquée. Vérifier le Référentiel SVT."
+   }
+  },
+  {
+   "code": "8112",
+   "bic": "",
+   "bloque": false,
+   "anomalie": null
+  },
+  {
+   "code": "8150",
+   "bic": "",
+   "bloque": true,
+   "anomalie": {
+    "type_anomalie": "SVT_INACTIF",
+    "code_svt": "8150",
+    "bic_svt": "INACTIFXXXX",
+    "detail": "SVT 8150 (Banque Oméga Inactive) est inactif — feuille bloquée. Vérifier le Référentiel SVT."
+   }
+  },
+  {
+   "code": "8160",
+   "bic": "X",
+   "bloque": false,
+   "anomalie": {
+    "type_anomalie": "SVT_INCOMPLET",
+    "code_svt": "8160",
+    "bic_svt": null,
+    "detail": "SVT 8160 (Union Sans Pays) est à compléter dans le Référentiel. Traitement continué avec les données disponibles."
+   }
+  },
+  {
+   "code": "4001",
+   "bic": "BIC",
+   "bloque": false,
+   "anomalie": null
+  },
+  {
+   "code": "",
+   "bic": "",
+   "bloque": false,
+   "anomalie": null
+  },
+  {
+   "code": "9",
+   "bic": "",
+   "bloque": false,
+   "anomalie": null
+  },
+  {
+   "code": "80",
+   "bic": "",
+   "bloque": false,
+   "anomalie": null
+  },
+  {
+   "code": "8",
+   "bic": "",
+   "bloque": false,
+   "anomalie": null
+  },
+  {
+   "code": "9208",
+   "bic": "",
+   "bloque": false,
+   "anomalie": null
+  }
+ ],
+ "enrichir": [
+  {
+   "compte": "8208",
+   "libelle_brut": "/8208 BANQUE ALPHA SA",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "8208",
+   "source_attendue": "pdf_direct"
+  },
+  {
+   "compte": "008401",
+   "libelle_brut": "/008401 BANQUE GAMMA",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "008401",
+   "source_attendue": "pdf_direct"
+  },
+  {
+   "compte": " 8300 ",
+   "libelle_brut": "BANQUE DELTA",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": " 8300 ",
+   "source_attendue": "pdf_direct"
+  },
+  {
+   "compte": "8999",
+   "libelle_brut": "inconnu du référentiel",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "",
+   "source_attendue": "non_resolu"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "BANQUE BETA BANQUE BETA ref CORITDNDXXX",
+   "bic_brut": "CORITDNDXXX",
+   "source": null,
+   "compte_attendu": "8208",
+   "source_attendue": "db_bic"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "VIR CCA COTISATION",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "8105",
+   "source_attendue": "db_libelle"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "ECOBANK",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "",
+   "source_attendue": "non_resolu"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "ECOBANK CAMEROUN",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "8110",
+   "source_attendue": "db_libelle"
+  },
+  {
+   "compte": "4001",
+   "libelle_brut": "ECOBANK CONGO",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "8210",
+   "source_attendue": "db_libelle"
+  },
+  {
+   "compte": "4001",
+   "libelle_brut": "sans indice",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "",
+   "source_attendue": "non_resolu"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "",
+   "source_attendue": "non_resolu"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "AFB",
+   "bic_brut": "ABCDEFGH",
+   "source": null,
+   "compte_attendu": "8120",
+   "source_attendue": "db_bic"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "rien",
+   "bic_brut": "INACTIFXXXX",
+   "source": null,
+   "compte_attendu": "",
+   "source_attendue": "non_resolu"
+  },
+  {
+   "compte": "9001",
+   "libelle_brut": "BICEC",
+   "bic_brut": "",
+   "source": "non_resolu",
+   "compte_attendu": "8140",
+   "source_attendue": "db_libelle"
+  },
+  {
+   "compte": "8208",
+   "libelle_brut": "x",
+   "bic_brut": "",
+   "source": "",
+   "compte_attendu": "8208",
+   "source_attendue": "pdf_direct"
+  },
+  {
+   "compte": "",
+   "libelle_brut": "VIR CCA",
+   "bic_brut": "",
+   "source": "db_libelle",
+   "compte_attendu": "",
+   "source_attendue": "db_libelle"
+  },
+  {
+   "compte": "4001",
+   "libelle_brut": "VIR CCA",
+   "bic_brut": "",
+   "source": "pdf_direct",
+   "compte_attendu": "4001",
+   "source_attendue": "pdf_direct"
+  },
+  {
+   "compte": "81",
+   "libelle_brut": "court",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "81",
+   "source_attendue": "pdf_direct_nr"
+  },
+  {
+   "compte": "8",
+   "libelle_brut": "AFB",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "8120",
+   "source_attendue": "db_libelle"
+  },
+  {
+   "compte": "ABCD",
+   "libelle_brut": "SGC",
+   "bic_brut": "",
+   "source": null,
+   "compte_attendu": "8130",
+   "source_attendue": "db_libelle"
+  }
+ ]
+}

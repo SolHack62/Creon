@@ -1,0 +1,33 @@
+[package]
+name = "rc-cli"
+description = "Binaire recon : lecture surveillée des pièces sources dans un sous-processus à durée, sortie et mémoire bornées."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rc_cli"
+
+[[bin]]
+name = "recon"
+path = "src/main.rs"
+
+[dependencies]
+rc-core.workspace = true
+rc-rules.workspace = true
+rc-ingest.workspace = true
+rc-enclos.workspace = true
+rc-store.workspace = true
+rc-report.workspace = true
+sha2.workspace = true
+serde_json.workspace = true
+chrono = { workspace = true, features = ["now"] }
+
+[dev-dependencies]
+rusqlite.workspace = true
+calamine.workspace = true
+
+[lints]
+workspace = true

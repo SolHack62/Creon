@@ -1,0 +1,17 @@
+[package]
+name = "rc-core"
+description = "Domaine pur du rapprochement des cotisations : montants, dates, rapprochement, sévérité. Sans E/S."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rust_decimal.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

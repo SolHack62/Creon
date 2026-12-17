@@ -1,0 +1,56 @@
+# Jeu de règles de sévérité CRCT (C8), format TOML du portage Rust.
+#
+# Version 2 : traduction du jeu YAML v1 (crct-backend/app/core/severity_rules.yaml, décision D5 du 2026-12-08),
+# règles, seuils et tolérance identiques.
+# Version 3 (décision D-PDF-3 du 2026-12-12) : PDF_IMAGE rejoint les types bloquants de S1. Ce type n'existe pas
+# dans la référence Python. Seuils, tolérance et autres règles inchangés.
+# Une version déjà enregistrée avec un autre contenu est refusée ; toute modification impose d'incrémenter
+# `version`.
+#
+# Montants en texte décimal (jamais de nombre à virgule flottante). La première règle applicable l'emporte.
+version = 3
+levels = ["MINOR", "MAJOR", "CRITICAL"]
+age_critical_days = 7              # âge > 7 jours : critique ; âge = jours écoulés depuis la date de règlement
+
+[parameters]
+tolerance_r1 = "10"                # XAF ; tolérance du rapprochement R1_COMPTE_MONTANT (écart absolu <= 10)
+
+[currency_thresholds.XAF]
+minor_max_gap = "10"               # <= 10 XAF : mineure (si non bloquante et âge <= 7 jours)
+critical_min_gap = "100000"        # >= 100 000 XAF : critique
+
+[[rules]]
+id = "S1_BLOCKING_TYPE"
+severity = "CRITICAL"
+when.type_in = [
+  "PDF_MANQUANT", "NON_RECONCILIE", "SVT_INCONNU", "SVT_INACTIF", "SVT_INCOMPLET",
+  "ERREUR_STATUS", "ERREUR_GENERATION", "MONTANT_ILLISIBLE", "PDF_IMAGE",
+]
+
+[[rules]]
+id = "S2_AGE"
+severity = "CRITICAL"
+when.age_days_gt = "age_critical_days"
+
+[[rules]]
+id = "S3_GAP_CRITICAL"
+severity = "CRITICAL"
+when.abs_gap_gte = "critical_min_gap"
+
+# S4 supprimée (décision du 2026-12-08) : ORPHELIN_PDF_IGNORE suit les règles de montant et d'âge,
+# sur le montant absolu de la transaction du relevé.
+
+[[rules]]
+id = "S5_MINOR_GAP"
+severity = "MINOR"                 # écarts nuls et rapprochements dans la tolérance compris ; toujours enregistrés
+when.abs_gap_lte = "minor_max_gap"
+
+[[rules]]
+id = "S6_MAJOR_GAP"
+severity = "MAJOR"
+when.abs_gap_gt = "minor_max_gap"
+when.abs_gap_lt = "critical_min_gap"
+
+[[rules]]
+id = "S7_DEFAULT"
+severity = "CRITICAL"              # un cas non prévu n'est jamais minoré

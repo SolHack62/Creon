@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# Scripts et notice du dossier de démonstration Windows : fins de ligne CRLF, attendues par cmd.exe
+demo/*.cmd text eol=crlf
+demo/*.txt text eol=crlf
+*.xlsx binary
+*.xls binary
+*.pdf binary
+*.zip binary
+*.webp binary
+*.png binary
+*.jpg binary

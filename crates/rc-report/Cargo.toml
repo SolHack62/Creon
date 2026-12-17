@@ -1,0 +1,19 @@
+[package]
+name = "rc-report"
+description = "Restitution d'un rapprochement rangé : synthèse JSON et classeur xlsx en cinq feuilles fixes, déterministes."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rc-core.workspace = true
+serde_json.workspace = true
+rust_xlsxwriter.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+calamine.workspace = true

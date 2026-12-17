@@ -1,0 +1,18 @@
+[package]
+name = "rc-store"
+description = "Stockage SQLite : dépôt de pièces haché, lectures, anomalies et journal d'audit chaîné, écrits en une transaction."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rusqlite.workspace = true
+sha2.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+chrono = { workspace = true, features = ["now"] }
+
+[lints]
+workspace = true
